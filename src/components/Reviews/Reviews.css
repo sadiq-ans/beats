@@ -1,0 +1,112 @@
+/* Reviews */
+.s-reviews {
+    width: 100%;
+    height: 100%;
+    margin-top: var(--space-20);
+}
+
+.s-reviews-container {
+    width: var(--container-width);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.s-reviews-bottom-content {
+    width: 100%;
+    height: 100%;
+    margin-top: var(--space-10);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-6);
+}
+
+.s-reviews-bottom-card {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    cursor: pointer;
+    background-color: transparent;
+    padding: var(--space-6);
+    border-radius: var(--border-radius-lg);
+    transition: var(--transition-normal);
+}
+
+.s-reviews-bottom-card:hover {
+    transform: scale(1.02);
+    border: 1px solid var(--border-color);
+    background-color: var(--theme4);
+}
+
+.s-reivews-bottom-card-left {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding-top: var(--space-3);
+}
+
+.s-reviews-bottom-rating-icons {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.s-reviews-bottom-rating-icons #s-star-rating {
+    color: var(--s-warning);
+    fill: var(--s-warning);
+}
+
+.s-review-bottom-review-text p {
+    font-size: var(--font-base);
+    font-weight: var(--font-weight-normal);
+    color: var(--secondary);
+}
+
+.s-review-bottom-review-username>p {
+    font-size: var(--font-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--primary);
+    display: block;
+}
+
+.s-review-bottom-review-username>p span:last-child {
+    font-size: var(--font-xs);
+    font-weight: var(--font-weight-normal);
+    color: var(--theme2);
+    display: block;
+}
+
+.s-reivews-bottom-card-right {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--border-radius-lg);
+}
+
+.s-reivews-bottom-card-right-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.s-reivews-bottom-card-right-image img {
+    width: 100%;
+    height: 100%;
+    object-position: center;
+    object-fit: cover;
+}

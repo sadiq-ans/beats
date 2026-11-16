@@ -1,0 +1,219 @@
+@media screen and (max-width:768px) {
+
+
+    /* Header */
+    .s-header-container {
+        width: 100%;
+    }
+
+    .s-navbar-menu {
+        display: none;
+    }
+
+    /* Hero */
+    .s-hero-content h1 {
+        width: 100%;
+    }
+
+    .s-hero-content p {
+        width: 100%;
+    }
+
+    /* Collections */
+    .s-collection-list {
+        display: block;
+    }
+
+    .s-collection-card-img {
+        height: 300px !important;
+    }
+}
+
+@media screen and (max-width:576px) {
+
+    .s-dark-btn,
+    .s-light-btn,
+    .s-light-btn-outlined {
+        padding: 12px 18px;
+    }
+
+    /* Announcement Bar */
+    .s-announcement-bar-center {
+        width: 100%;
+        text-align: center;
+        font-size: var(--font-sm);
+    }
+
+    .s-announcement-bar-btn {
+        display: none;
+    }
+
+    /* Header */
+    .s-header-icons .s-header-right-icon:nth-child(1),
+    .s-header-icons .s-header-right-icon:nth-child(4),
+    .s-header-icons .s-header-searchbar {
+        display: none !important;
+    }
+
+    .s-navbar-menu-icon {
+        display: inline;
+    }
+
+
+    /* Hero */
+    .s-hero-content {
+        padding: 100px var(--space-10);
+    }
+
+    .s-hero-content h1 {
+        font-size: var(--font-2xl);
+    }
+
+    .go-to-scroll {
+        right: var(--space-6);
+        bottom: var(--space-6);
+    }
+
+    /* Collections */
+    .s-collection-card-content {
+        padding: var(--space-3) 0 var(--space-10) 0;
+    }
+
+    /* Product Card */
+    .s-container-header {
+        flex-direction: column;
+    }
+
+    .s-product-list,
+    .s-headphone-collection-product-list,
+    .s-product-list-grid {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-6) !important;
+    }
+
+    .s-product-card,
+    .s-headphone-collection-product-list-card {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: var(--space-4);
+    }
+
+    .s-product-card-img,
+    .s-headphone-collection-product-list-card-img {
+        max-width: 180px !important;
+        height: 180px !important;
+    }
+
+    .s-container-header>.right button {
+        margin: var(--space-3) 0 0 0 !important;
+    }
+
+    .s-container-header>.right select {
+        margin-top: var(--space-3);
+    }
+
+    /* Headphones Collections */
+    .s-headphone-collection-list {
+        flex-direction: column;
+    }
+
+    .s-headphone-collection-left {
+        height: 300px !important;
+    }
+
+    .s-headphone-collection-product-list {
+        flex-direction: column;
+        gap: var(--space-10);
+    }
+
+    .s-headphone-collection-product-list-card {
+        width: 100%;
+    }
+
+    /* Offer */
+
+    .s-offers-container {
+        flex-direction: column;
+    }
+
+    .s-offer-content h1 {
+        width: 100%;
+        font-size: var(--font-xl);
+    }
+
+    /* Reviews */
+    .s-reviews-bottom-content {
+        flex-direction: column;
+        gap: var(--space-6);
+    }
+
+    /* Blogs */
+    .s-blogs-bottom-content {
+        flex-direction: column;
+        gap: var(--space-10) !important;
+    }
+
+    /* Faqs */
+    .s-faq-bottom {
+        display: flex !important;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    /* Bottom Features */
+    .s-bottom-features-content {
+        flex-direction: column;
+        gap: var(--space-10);
+        padding: var(--space-10) 0;
+    }
+
+    /* Footer */
+    .s-footer-link-card-title h2 {
+        margin-top: var(--space-10);
+    }
+
+    .s-footer-top-content {
+        gap: var(--space-6) !important;
+    }
+
+    .s-footer-top-content,
+    .s-footer-brand-specification,
+    .s-footer-all-links,
+    .s-footer-bottom-container {
+        flex-direction: column !important;
+    }
+
+    .s-footer-bottom-container {
+        gap: var(--space-6);
+    }
+
+    .s-single-product-container {
+        flex-direction: column;
+        gap: var(--space-3) !important;
+    }
+
+    .s-single-product-container>.right,
+    .s-single-product-container>.left {
+        width: 100%;
+    }
+
+    .s-single-product-container>.left {
+        flex-direction: column;
+    }
+
+    .s-product-image-list {
+        flex-direction: row;
+        order: 1;
+    }
+
+    .s-single-product-image {
+        height: 400px !important;
+    }
+
+    .s-single-product-image img {
+        width: 100% !important;
+    }
+
+}

@@ -1,0 +1,89 @@
+/* Collections */
+.s-collection {
+    width: 100%;
+    height: 100%;
+    margin-top: var(--space-20);
+}
+
+.s-collection-container {
+    width: var(--container-width);
+}
+
+.s-collection-card {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.s-collection-card-img {
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+}
+
+.s-collection-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: var(--transition-normal);
+}
+
+.s-collection-card-content {
+    width: 100%;
+    color: var(--primary);
+    padding: var(--space-6) 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-3);
+}
+
+.s-collection-card-content>.left {
+    width: 80%;
+}
+
+.s-collection-card-content>.left h1 {
+    font-size: var(--font-xl);
+    font-weight: var(--font-weight-semibold);
+}
+
+.s-collection-card:hover .s-collection-card-content>.left h1 {
+    color: var(--primary-hover);
+}
+
+.s-collection-card-content>.left p {
+    font-size: var(--font-base);
+    font-weight: var(--font-weight-normal);
+    margin-top: var(--space-2);
+    color: var(--secondary);
+}
+
+.s-collection-card-content>.right button {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: var(--border-radius-xl);
+    background-color: var(--primary);
+    color: var(--theme4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: var(--transition-normal);
+}
+
+.s-collection-card:hover .s-collection-card-content>.right button {
+    background-color: var(--primary-hover);
+}
+
+.s-collection-card:hover .s-collection-card-img img {
+    transform: scale(1.05);
+}
+
+.s-collection-card:hover .s-collection-card-content>.right button {
+    transform: rotate(45deg);
+}

@@ -1,0 +1,23 @@
+/* Breadcrumb */
+.s-breadcrumb {
+  width: 100%;
+  height: 100%;
+  margin-top: var(--space-10);
+}
+
+.s-breadcrumb-container {
+  width: var(--container-width);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.s-breadcrumb-item button {
+  color: var(--secondary);
+  font-size: var(--font-base);
+  font-weight: var(--font-weight-normal);
+}
+
+.s-breadcrumb-item button span {
+  color: var(--theme2);
+}

@@ -1,0 +1,37 @@
+import { MoveUpRight } from "lucide-react"
+import { collectionItem } from "../../data/collectionsListData";
+import "./CollectionsList.css"
+
+function CollectionsList() {
+    return (
+        <div>
+            <section className="s-collection s-collection-section" id="collection-section">
+                <div className="s-collection-container">
+                    <div className="s-collection-list">
+
+                        {collectionItem.map((item) => (
+                            <div className="s-collection-card" key={item.id}>
+                                <div className="s-collection-card-img">
+                                    <img src={item.image} alt={item.title} />
+                                </div>
+
+                                <div className="s-collection-card-content">
+                                    <div className="left">
+                                        <h1>{item.title}</h1>
+                                        <p>{item.description}</p>
+                                    </div>
+
+                                    <div className="right">
+                                        <button><MoveUpRight size={20} /></button>
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </div>
+    );
+}
+
+export default CollectionsList;
