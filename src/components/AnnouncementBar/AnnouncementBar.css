@@ -1,7 +1,10 @@
-/* s-announcement-bar */
+.s-announcement-bar,
+.s-announcement-bar-btn {
+    color: var(--theme4)
+}
+
 .s-announcement-bar {
-    background-color: var(--primary);
-    color: var(--theme4);
+    background-color: var(--primary)
 }
 
 .s-announcement-bar-container {
@@ -9,7 +12,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 16px 8px;
+    padding: 16px 8px
 }
 
 .s-announcement-bar-center {
@@ -19,9 +22,5 @@
     gap: var(--space-3);
     font-size: var(--font-sm);
     font-weight: var(--font-weight-normal);
-    text-transform: capitalize;
-}
-
-.s-announcement-bar-btn {
-    color: var(--theme4);
+    text-transform: capitalize
 }

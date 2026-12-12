@@ -1,5 +1,5 @@
+/* -------------------------------- 768px ----------------------------------- */
 @media screen and (max-width:768px) {
-
 
     /* Header */
     .s-header-container {
@@ -27,8 +27,14 @@
     .s-collection-card-img {
         height: 300px !important;
     }
+
+    /* Blog */
+    .s-single-blog-container {
+        width: 100%;
+    }
 }
 
+/* -------------------------------- 576px ----------------------------------- */
 @media screen and (max-width:576px) {
 
     .s-dark-btn,
@@ -58,7 +64,6 @@
     .s-navbar-menu-icon {
         display: inline;
     }
-
 
     /* Hero */
     .s-hero-content {
@@ -133,7 +138,6 @@
     }
 
     /* Offer */
-
     .s-offers-container {
         flex-direction: column;
     }

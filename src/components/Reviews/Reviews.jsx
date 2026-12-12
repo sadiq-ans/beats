@@ -1,6 +1,7 @@
 import { Star } from "lucide-react";
 import { reviewItem } from "../../data/reviewsData";
 import { useNavigate } from "react-router-dom";
+import { motion } from "motion/react";
 import "./Reviews.css"
 
 function Reviews() {
@@ -10,7 +11,15 @@ function Reviews() {
         <section className="s-reviews">
             <div className="s-reviews-container">
 
-                <div className="s-reviews-title s-container-header">
+                <motion.div
+                    initial={{ opacity: 0, y: 100 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{
+                        duration: 0.8,
+                        ease: "easeOut",
+                    }}
+                    className="s-reviews-title s-container-header">
                     <div className="left">
                         <h1>Reviews</h1>
                         <p>Real stories from our happy customers.</p>
@@ -18,9 +27,17 @@ function Reviews() {
                     <div className="right">
                         <button onClick={() => navigate("products")} className="s-dark-btn">Shop Now</button>
                     </div>
-                </div>
+                </motion.div>
 
-                <div className="s-reviews-bottom-content">
+                <motion.div
+                    initial={{ opacity: 0, y: 100 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{
+                        duration: 0.8,
+                        ease: "easeOut",
+                    }}
+                    className="s-reviews-bottom-content">
                     {reviewItem.map((item) => (
                         <div className="s-reviews-bottom-card" key={item.id}>
 
@@ -57,7 +74,7 @@ function Reviews() {
                             </div>
                         </div>
                     ))}
-                </div>
+                </motion.div>
             </div>
         </section>
     );

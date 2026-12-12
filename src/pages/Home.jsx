@@ -23,8 +23,8 @@ function Home() {
             <ProductCard />
             <HeadphoneCollection />
             <Offers />
-            <BestSeller />
             <Reviews />
+            <BestSeller />
             <Blog />
             <Faq />
             <BottomFeatures />

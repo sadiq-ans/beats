@@ -1,7 +1,8 @@
 import { Moon, UserRound, Search, ShoppingBag, TextAlignStart, Heart, Languages, ChevronDown, AudioLines } from "lucide-react"
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import "./Header.css"
-import { useState } from "react";
+import { useContext, useState } from "react";
+import { FavoriteContext } from "../../context/FavoriteContext";
 
 const navLinks = [
     "Everyday frontiers",
@@ -16,6 +17,10 @@ const dropdownLinks = ["Connected Home", "Headphones", "Earphones", "Speakers", 
 
 const Header = () => {
     const [isOpen, setIsOpen] = useState(false);
+
+    const navigate = useNavigate();
+
+    const { favorite } = useContext(FavoriteContext);
     return (
         <>
             <div className="sticky-header">
@@ -25,8 +30,10 @@ const Header = () => {
                     <div className="s-header-container">
 
                         <div className="s-header-navbar-logo">
-                            <span><AudioLines /></span>
-                            <h3>Beats</h3>
+                            <button onClick={() => navigate("/")}>
+                                <span><AudioLines /></span>
+                                <h3>Beats</h3>
+                            </button>
                         </div>
 
                         <div className="s-header-icons">
@@ -47,16 +54,16 @@ const Header = () => {
                                 </button>
                             </div>
 
-                            <button className="s-header-right-icon">
-                                <Heart size={20} />
-                            </button>
-
-                            <div className="s-header-shopping-cart">
-                                <span className="s-badge s-cart-badge">5</span>
+                            <div className="s-header-heart-cart">
+                                <span className="s-badge s-heart-badge">{favorite.length}</span>
                                 <button className="s-header-right-icon">
-                                    <ShoppingBag size={20} />
+                                    <Heart size={20} />
                                 </button>
                             </div>
+
+                            <button className="s-header-right-icon">
+                                <ShoppingBag size={20} />
+                            </button>
 
                             <button className="s-header-right-icon">
                                 <UserRound size={20} />
@@ -108,7 +115,7 @@ const Header = () => {
                     </div>
                 </section>
 
-                <section className="s-collapse-navbar-menu" style={{display: !isOpen? "none" : "flex"}}>
+                <section className="s-collapse-navbar-menu" style={{ display: !isOpen ? "none" : "flex" }}>
                     <div className="s-collapse-navbar-menu-container">
                         <div className="s-navbar-collapse-menu-links">
 

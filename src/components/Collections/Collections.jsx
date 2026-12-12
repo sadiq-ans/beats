@@ -1,6 +1,7 @@
 import { MoveUpRight } from "lucide-react"
 import { collectionItem } from "../../data/collectionData";
 import { Link } from "react-router-dom";
+import { motion } from "motion/react";
 import "./Collections.css"
 
 function Collections() {
@@ -8,7 +9,15 @@ function Collections() {
         <div>
             <section className="s-collection" id="collection-section">
                 <div className="s-collection-container">
-                    <div className="s-collection-list">
+                    <motion.div
+                        initial={{ opacity: 0, y: 100 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{
+                            duration: 0.8,
+                            ease: "easeOut",
+                        }}
+                        className="s-collection-list">
 
                         {collectionItem.map((item) => (
                             <Link to={"/collections"} className="s-collection-card" key={item.id}>
@@ -28,7 +37,7 @@ function Collections() {
                                 </div>
                             </Link>
                         ))}
-                    </div>
+                    </motion.div>
                 </div>
             </section>
         </div>

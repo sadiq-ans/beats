@@ -1,9 +1,8 @@
-/* Bottom Features */
 .s-bottom-features {
     width: 100%;
     height: 100%;
     margin-top: var(--space-20);
-    background-color: var(--theme3);
+    background-color: var(--theme3)
 }
 
 .s-bottom-features-container {
@@ -11,32 +10,32 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: var(--space-16) 0;
+    padding: var(--space-16) 0
 }
 
 .s-bottom-features-content {
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    gap: var(--space-4);
+    gap: var(--space-4)
 }
 
 .s-bottom-features-card {
     width: 100%;
     color: var(--primary);
     text-transform: capitalize;
-    text-align: left;
+    text-align: left
 }
 
 .s-bottom-features-card-icon {
     width: 60px;
-    fill: var(--primary-hover);
+    fill: var(--primary-hover)
 }
 
 .s-bottom-features-card>h2 {
     font-size: var(--font-xl);
     font-weight: var(--font-weight-medium);
-    margin-top: var(--space-6);
+    margin-top: var(--space-6)
 }
 
 .s-bottom-features-card>p {
@@ -44,5 +43,5 @@
     font-weight: var(--font-weight-normal);
     color: var(--secondary);
     margin-top: var(--space-3);
-    line-height: 1.3;
+    line-height: 1.3
 }

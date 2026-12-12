@@ -25,8 +25,8 @@ function ShopAll() {
                 ]}
             />
             <ProductsList />
-            <BestSeller />
             <Reviews />
+            <BestSeller />
             <Blog />
             <Faq />
             <BottomFeatures />

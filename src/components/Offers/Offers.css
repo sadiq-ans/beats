@@ -1,9 +1,8 @@
-/* Offers */
 .s-offers {
     width: 100%;
     height: 100%;
     margin-top: var(--space-20);
-    padding: var(--space-12) 0;
+    padding: var(--space-12) 0
 }
 
 .s-offers-container {
@@ -12,7 +11,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: var(--space-8);
+    gap: var(--space-8)
 }
 
 .s-offers-left,
@@ -23,14 +22,14 @@
     border-radius: var(--border-radius-lg);
     overflow: hidden;
     cursor: pointer;
-    text-transform: capitalize;
+    text-transform: capitalize
 }
 
 .s-offer-img {
     width: 100%;
     height: 100%;
     position: absolute;
-    z-index: -1;
+    z-index: -1
 }
 
 .s-offer-img img {
@@ -38,12 +37,12 @@
     height: 100%;
     object-fit: cover;
     object-position: center;
-    transition: var(--transition-normal);
+    transition: var(--transition-normal)
 }
 
 .s-offers-left:hover .s-offer-img img,
 .s-offers-right:hover .s-offer-img img {
-    transform: scale(1.05);
+    transform: scale(1.05)
 }
 
 .s-offer-content {
@@ -54,9 +53,9 @@
     flex-direction: column;
     justify-content: flex-end;
     align-items: flex-start;
-    background: linear-gradient(45deg, rgb(0, 0, 0), rgba(0, 0, 0, 0));
+    background: linear-gradient(45deg, #000, rgba(0, 0, 0, 0));
     color: var(--theme4);
-    z-index: 50;
+    z-index: 50
 }
 
 .s-offer-content h1 {
@@ -64,7 +63,7 @@
     font-size: var(--font-2xl);
     font-weight: 500;
     text-transform: capitalize;
-    color: var(--s-light-color);
+    color: var(--s-light-color)
 }
 
 .s-offer-content button {
@@ -74,5 +73,5 @@
     align-items: center;
     gap: var(--space-3);
     color: var(--theme4);
-    font-size: var(--font-base);
+    font-size: var(--font-base)
 }

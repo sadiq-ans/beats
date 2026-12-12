@@ -1,14 +1,13 @@
-/* Header */
 .sticky-header {
     position: sticky;
     top: 0;
-    z-index: 1000;
+    z-index: 1000
 }
 
 .s-header {
     background-color: var(--theme4);
     border-bottom: 1px solid var(--border-color);
-    color: var(--primary);
+    color: var(--primary)
 }
 
 .s-header-container {
@@ -16,93 +15,95 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8px;
+    padding: 20px 8px
 }
 
-.s-header-navbar-logo {
+.s-header-navbar-logo button {
     display: flex;
     justify-content: flex-start;
     align-items: center;
     gap: var(--space-3);
+    color: var(--primary-hover)
+}
+
+.s-header-icons,
+.s-header-right-icon {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-1)
 }
 
 .s-header-icons {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: var(--space-1);
+    align-items: center
 }
 
 .s-header-right-icon {
     padding: 8px;
     border-radius: var(--border-radius-xl);
-    display: flex;
-    justify-content: center;
     align-items: center;
-    gap: var(--space-1);
     text-transform: uppercase;
     font-size: 14px;
-    color: var(--primary) !important;
+    color: var(--primary) !important
+}
+
+.s-header-icons button:first-child,
+.s-header-searchbar input {
+    border: 1px solid var(--border-color);
+    font-size: var(--font-sm)
 }
 
 .s-navbar-menu-icon {
-    display: none;
+    display: none
 }
 
 .s-header-icons button:first-child {
-    border: 1px solid var(--border-color);
-    margin-right: var(--space-3);
-    font-size: var(--font-sm);
+    margin-right: var(--space-3)
 }
 
 .s-header-searchbar {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 0 16px;
+    margin: 0 16px
 }
 
 .s-header-searchbar input {
-    border: 1px solid var(--border-color);
     padding: 8px 16px;
-    border-radius: var(--border-radius-xl);
-    font-size: var(--font-sm);
+    border-radius: var(--border-radius-xl)
 }
 
 .s-header-searchbar .s-header-right-icon {
-    margin-left: -45px;
+    margin-left: -45px
 }
 
 .s-moon-icon {
-    background-color: var(--theme3);
+    background-color: var(--theme3)
 }
 
-.s-header-shopping-cart {
-    position: relative;
+.s-header-heart-cart {
+    position: relative
 }
 
-.s-cart-badge {
+.s-heart-badge {
     background-color: var(--s-danger);
     color: var(--theme4);
     position: absolute;
-    top: 3px;
-    right: 3px;
+    top: 2px;
+    right: 0
 }
 
-
-/* Navbar menu */
 .s-navbar-menu {
     background-color: var(--theme4);
     color: var(--primary);
     box-shadow: var(--shadow-sm);
-    padding: 26px 8px;
+    padding: 26px 8px
 }
 
 .s-navbar-menu-links {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: var(--space-3);
+    gap: var(--space-3)
 }
 
 .s-dropdown-btn {
@@ -110,7 +111,7 @@
     justify-content: center;
     align-items: center;
     gap: 8px;
-    position: relative;
+    position: relative
 }
 
 .s-dropdown-content {
@@ -122,43 +123,43 @@
     display: none;
     flex-direction: column;
     box-shadow: var(--shadow-md);
-    border-radius: var(--border-radius-lg);
+    border-radius: var(--border-radius-lg)
 }
 
 .s-navbar-dropdown:hover .s-dropdown-content {
-    display: flex;
+    display: flex
 }
 
 .s-dropdown-links {
     padding: var(--space-2) var(--space-6);
     color: var(--secondary-hover);
-    transition: var(--transition-normal);
+    transition: var(--transition-normal)
 }
 
 .s-dropdown-links:first-child {
-    padding-top: 24px;
+    padding-top: 24px
 }
 
 .s-dropdown-links:last-child {
-    padding-bottom: 24px;
+    padding-bottom: 24px
 }
 
 .s-dropdown-links:hover {
-    color: var(--accent);
+    color: var(--accent)
 }
 
 .s-navbar-single-link {
     display: flex;
     align-items: center;
     gap: var(--space-3);
-    text-transform: capitalize;
+    text-transform: capitalize
 }
 
 .s-link-hvr-1 {
     color: var(--primary);
     text-decoration: none;
     position: relative;
-    display: inline-block;
+    display: inline-block
 }
 
 .s-link-hvr-1::after {
@@ -169,14 +170,13 @@
     height: 1px;
     bottom: -5px;
     left: 0;
-    transition: width 0.3s ease-in-out;
+    transition: width .3s ease-in-out
 }
 
 .s-link-hvr-1:hover::after {
-    width: 100%;
+    width: 100%
 }
 
-/* Collapse */
 .s-collapse-navbar-menu {
     width: 100%;
     height: 100vh;
@@ -188,7 +188,7 @@
     top: 0;
     left: 0;
     background-color: var(--theme3);
-    transition: height var(--transition-normal);
+    transition: height var(--transition-normal)
 }
 
 .s-collapse-navbar-menu-container {
@@ -196,22 +196,22 @@
     display: flex;
     justify-content: flex-start;
     flex-direction: column;
-    margin-top: var(--space-3);
+    margin-top: var(--space-3)
 }
 
 .s-collapse-dropdown-content {
     display: none;
-    transition: var(--transition-normal);
+    transition: var(--transition-normal)
 }
 
 .s-collapse-navbar-single-link {
     display: flex;
-    flex-direction: column;
+    flex-direction: column
 }
 
-.s-collapse-navbar-single-link>.s-link-hvr-1,
 .s-collapse-dropdown-links,
-.s-collapse-dropdownbtn {
+.s-collapse-dropdownbtn,
+.s-collapse-navbar-single-link>.s-link-hvr-1 {
     display: block;
-    padding: var(--space-1);
+    padding: var(--space-1)
 }

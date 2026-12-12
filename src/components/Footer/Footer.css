@@ -1,13 +1,22 @@
-/* Footer */
+.s-footer-link-card ul,
+.s-footer-newsbox-content p,
+.s-footer-newsbox-form input {
+    margin-top: var(--space-3)
+}
+
+.s-footer,
+.s-footer-bottom {
+    background-color: var(--primary);
+    height: 100%
+}
+
 .s-footer {
     width: 100%;
-    height: 100%;
     padding: 50px 5%;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'DM Sans';
-    background-color: var(--primary);
+    font-family: 'DM Sans'
 }
 
 .s-footer-container {
@@ -16,7 +25,7 @@
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    color: var(--theme4);
+    color: var(--theme4)
 }
 
 .s-footer-top-content {
@@ -25,29 +34,29 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: var(--space-20);
+    gap: var(--space-20)
 }
 
 .s-footer-brand-specification {
-    flex: 1;
+    flex: 1
 }
 
 .s-footer-brand-specification-title {
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    gap: var(--space-3);
+    gap: var(--space-3)
 }
 
 .s-footer-brand-specification-title h1 {
     font-size: var(--font-2xl);
-    font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium)
 }
 
 .s-footer-brand-specification-description p {
     margin-top: var(--space-3);
     font-size: var(--font-base);
-    font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal)
 }
 
 .s-footer-brand-social-links {
@@ -55,11 +64,11 @@
     justify-content: flex-start;
     align-items: center;
     gap: var(--space-3);
-    margin-top: var(--space-6);
+    margin-top: var(--space-6)
 }
 
 .s-footer-brand-social-links>.box {
-    cursor: pointer;
+    cursor: pointer
 }
 
 .s-footer-all-links {
@@ -68,24 +77,23 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    flex: 2;
+    flex: 2
 }
 
 .s-footer-link-card {
     width: 100%;
     display: flex;
-    flex-direction: column;
+    flex-direction: column
 }
 
 .s-footer-link-card-title h2 {
     font-size: var(--font-lg);
     font-weight: var(--font-weight-semibold);
-    color: var(--s-light-color);
+    color: var(--s-light-color)
 }
 
 .s-footer-link-card ul {
-    list-style: none;
-    margin-top: var(--space-3);
+    list-style: none
 }
 
 .s-footer-link-card-linklist {
@@ -94,17 +102,17 @@
     gap: var(--space-3);
     text-align: left;
     margin: 0;
-    padding: 0;
+    padding: 0
 }
 
 .s-footer-link-card-linklist li {
     font-weight: var(--font-weight-normal);
     font-size: var(--font-base);
-    transition: var(--transition-normal);
+    transition: var(--transition-normal)
 }
 
 .s-footer-link-card-linklist li:hover {
-    color: var(--theme2);
+    color: var(--theme2)
 }
 
 .s-footer-newsbox {
@@ -113,40 +121,35 @@
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
-    flex: 1;
+    flex: 1
 }
 
 .s-footer-newsbox-content h2 {
     font-size: var(--font-xl);
-    font-weight: var(--font-weight-semibold);
-}
-
-.s-footer-newsbox-content p {
-    margin-top: var(--space-3);
+    font-weight: var(--font-weight-semibold)
 }
 
 .s-footer-newsbox-form form {
     width: 100%;
     height: 100%;
     display: flex;
-    flex-direction: column;
+    flex-direction: column
 }
 
 .s-footer-newsbox-form input {
     padding: 14px 20px;
     border-radius: var(--border-radius-lg);
-    margin-top: var(--space-3);
-    color: var(--theme4);
+    color: var(--theme4)
 }
 
 .s-footer-newsbox-form form input:first-child {
     background-color: transparent;
-    border: 2px solid var(--secondary);
+    border: 2px solid var(--secondary)
 }
 
 .s-footer-newsbox-form form input:first-child::placeholder {
     color: var(--theme4);
-    opacity: 0.5;
+    opacity: .5
 }
 
 .s-footer-newsbox-form button {
@@ -154,53 +157,52 @@
     font-size: var(--font-base);
     color: var(--primary);
     font-weight: var(--font-weight-semibold);
-    cursor: pointer;
+    cursor: pointer
+}
+
+.s-footer-bottom p,
+.s-footer-newsbox-form form p {
+    font-weight: var(--font-weight-normal);
+    color: var(--theme4)
 }
 
 .s-footer-newsbox-form form p {
     font-size: var(--font-sm);
-    color: var(--theme4);
-    font-weight: var(--font-weight-normal);
-    margin-top: var(--space-6);
-
+    margin-top: var(--space-6)
 }
 
 .s-footer-bottom {
     width: 100%;
-    height: 100%;
-    background-color: var(--primary);
     border-top: 1px solid var(--secondary);
-    padding: var(--space-10) 0;
+    padding: var(--space-10) 0
 }
 
 .s-footer-bottom-container {
     width: var(--container-width);
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: flex-start
 }
 
 .s-footer-bottom p {
-    font-size: var(--font-base);
-    font-weight: var(--font-weight-normal);
-    color: var(--theme4);
+    font-size: var(--font-base)
 }
 
 .payment-methods {
     display: flex;
     justify-content: flex-end;
     align-items: flex-start;
-    gap: var(--space-3);
+    gap: var(--space-3)
 }
 
 .payment-methods>.box {
     width: 100%;
-    height: 26px;
+    height: 26px
 }
 
 .payment-methods>.box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
+    object-position: center
 }

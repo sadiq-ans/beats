@@ -1,18 +1,17 @@
-/* Collections */
 .s-collection {
     width: 100%;
     height: 100%;
-    margin-top: var(--space-20);
+    margin-top: var(--space-20)
 }
 
 .s-collection-container {
-    width: var(--container-width);
+    width: var(--container-width)
 }
 
 .s-collection-card {
     width: 100%;
     height: 100%;
-    cursor: pointer;
+    cursor: pointer
 }
 
 .s-collection-card-img {
@@ -22,7 +21,7 @@
     justify-content: center;
     align-items: center;
     border-radius: var(--border-radius-lg);
-    overflow: hidden;
+    overflow: hidden
 }
 
 .s-collection-card-img img {
@@ -30,7 +29,7 @@
     height: 100%;
     object-fit: cover;
     object-position: center;
-    transition: var(--transition-normal);
+    transition: var(--transition-normal)
 }
 
 .s-collection-card-content {
@@ -40,27 +39,27 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: var(--space-3);
+    gap: var(--space-3)
 }
 
 .s-collection-card-content>.left {
-    width: 80%;
+    width: 80%
 }
 
 .s-collection-card-content>.left h1 {
     font-size: var(--font-xl);
-    font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold)
 }
 
 .s-collection-card:hover .s-collection-card-content>.left h1 {
-    color: var(--primary-hover);
+    color: var(--primary-hover)
 }
 
 .s-collection-card-content>.left p {
     font-size: var(--font-base);
     font-weight: var(--font-weight-normal);
     margin-top: var(--space-2);
-    color: var(--secondary);
+    color: var(--secondary)
 }
 
 .s-collection-card-content>.right button {
@@ -73,17 +72,28 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: var(--transition-normal);
+    transition: var(--transition-normal)
 }
 
 .s-collection-card:hover .s-collection-card-content>.right button {
     background-color: var(--primary-hover);
+    transform: rotate(45deg)
 }
 
 .s-collection-card:hover .s-collection-card-img img {
-    transform: scale(1.05);
+    transform: scale(1.05)
 }
 
-.s-collection-card:hover .s-collection-card-content>.right button {
-    transform: rotate(45deg);
+.s-collection-section {
+    margin-top: var(--space-10)
+}
+
+.s-collection-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: var(--space-6);
+    margin-top: var(--space-6)
 }

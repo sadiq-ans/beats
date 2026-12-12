@@ -15,8 +15,8 @@ function ProductPage() {
             <AnnouncementBar />
             <Header />
             <SingleProduct />
-            <BestSeller />
             <Reviews />
+            <BestSeller />
             <Blog />
             <Faq />
             <BottomFeatures />

@@ -1,24 +1,46 @@
-import { Heart } from "lucide-react"
+import { FolderHeart, Heart, Star } from "lucide-react"
 import { headphoneProductItem } from "../../data/headphoneCollectionsData";
 import { Link, useNavigate } from "react-router-dom";
 import "./HeadphoneCollection.css"
+import { useContext } from "react";
+import { FavoriteContext } from "../../context/FavoriteContext";
+import { motion } from "motion/react";
 
 function HeadphoneCollection() {
     const navigate = useNavigate();
+
+    const { addFavorite, isFavorite } = useContext(FavoriteContext);
 
     return (
         <section className="s-headphone-collection">
             <div className="s-headphone-collection-container">
                 <div className="s-headphone-collection-list">
-                    <div className="s-headphone-collection-left">
+                    <motion.div
+                        initial={{ opacity: 0, y: 100 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{
+                            duration: 0.8,
+                            ease: "easeOut",
+                        }}
+                        className="s-headphone-collection-left">
                         <img
                             src="https://i.pinimg.com/1200x/29/04/76/290476f54d8d02358fb671e6e1a4b188.jpg"
                             alt="img"
                         />
-                    </div>
+                    </motion.div>
 
-                    <div className="s-headphone-collection-right">
-                        <div className="s-headphone-collection-top">
+                    <div
+                        className="s-headphone-collection-right">
+                        <motion.div
+                            initial={{ opacity: 0, y: 100 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{
+                                duration: 0.8,
+                                ease: "easeOut",
+                            }}
+                            className="s-headphone-collection-top">
                             <div className="s-headphone-collection-top-icon">
                                 <svg
                                     id="s-2cir-icon"
@@ -38,32 +60,43 @@ function HeadphoneCollection() {
                                 assortment of top-tier fitness tech gadgets.
                             </p>
                             <button onClick={() => navigate("/collections")} className="s-dark-btn">Shop Collection</button>
-                        </div>
+                        </motion.div>
 
-                        <div className="s-headphone-collection-bottom">
+                        <motion.div
+                            initial={{ opacity: 0, y: 100 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{
+                                duration: 0.8,
+                                ease: "easeOut",
+                            }}
+                            className="s-headphone-collection-bottom">
                             <div className="s-headphone-collection-product-list">
                                 {headphoneProductItem.map((item) => (
-                                    <Link
+                                    <div
                                         className="s-headphone-collection-product-list-card"
                                         key={item.id}
-                                        to={`/products/${item.id}`}
                                     >
                                         <div className="s-headphone-collection-product-list-card-img">
-                                            <button><Heart size={20} /></button>
-                                            <img src={item.image} alt={item.name} />
+                                            <button className="s-product-card-img-btn1 s-product-collection-img-btn1" onClick={() => addFavorite(item.id)}>{isFavorite(item.id) ? <FolderHeart size={20} className="s-heart-active" /> : <Heart size={20} />}</button>
+                                            <Link to={`/products/${item.id}`}><img src={item.image} alt={item.name} /></Link>
+                                            <button className="s-product-card-img-btn2">
+                                                <Star size={14} />
+                                                {item.rating}
+                                            </button>
                                         </div>
 
-                                        <div className="s-headphone-collection-product-list-card-content">
+                                        <Link to={`/products/${item.id}`} className="s-headphone-collection-product-list-card-content">
                                             <h1>{item.name}</h1>
                                             <h2>
                                                 {item.price} <span>{item.oldPrice}</span>
                                             </h2>
                                             <p>{item.category}</p>
-                                        </div>
-                                    </Link>
+                                        </Link>
+                                    </div>
                                 ))}
                             </div>
-                        </div>
+                        </motion.div>
                     </div>
                 </div>
             </div>

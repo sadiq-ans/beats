@@ -1,5 +1,6 @@
 import { ArrowUpRight, MoveDown } from "lucide-react"
 import { useNavigate } from 'react-router-dom';
+import { motion } from "motion/react";
 import "./Hero.css"
 
 const Hero = () => {
@@ -13,10 +14,18 @@ const Hero = () => {
   return (
     <>
       <section className="s-hero">
-        <div className="s-hero-container">
+        <motion.div
+          initial={{ opacity: 0, y: 100 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{
+            duration: 0.8,
+            ease: "easeOut",
+          }}
+          className="s-hero-container">
           <div className="s-hero-image">
             <img
-              src="https://i.pinimg.com/1200x/fa/c2/b0/fac2b045f8fa6a55725e14e91a89e8a4.jpg"
+              src="https://i.pinimg.com/1200x/95/4b/b5/954bb5a96394218087bb2e9ff20984be.jpg"
               alt="Featured gadget"
             />
           </div>
@@ -41,7 +50,7 @@ const Hero = () => {
             Scroll
             <span><MoveDown size={20} /></span>
           </button>
-        </div>
+        </motion.div>
       </section>
     </>
   );

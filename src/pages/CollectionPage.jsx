@@ -3,7 +3,7 @@ import BestSeller from "../components/BestSeller/BestSeller"
 import Blog from "../components/Blog/Blog"
 import BottomFeatures from "../components/BottomFeatures/BottomFeatures"
 import Breadcrumb from "../components/Breadcrumb/Breadcrumb"
-import CollectionsList from "../components/CollectionsList/CollectionsList"
+import CollectionsList from "../components/Collections/CollectionsList"
 import Faq from "../components/Faq/Faq"
 import Footer from "../components/Footer/Footer"
 import Header from "../components/Header/Header"
@@ -25,8 +25,8 @@ function CollectionPage() {
                 ]}
             />
             <CollectionsList />
-            <BestSeller />
             <Reviews />
+            <BestSeller />
             <Blog />
             <Faq />
             <BottomFeatures />

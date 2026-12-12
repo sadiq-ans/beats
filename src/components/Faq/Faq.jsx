@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Plus, Headset } from "lucide-react";
 import { faqItem } from "../../data/faqData";
 import { useNavigate } from "react-router-dom";
+import { motion } from "motion/react";
 import "./Faq.css"
 
 function Faq() {
@@ -10,14 +11,30 @@ function Faq() {
 
     return (
         <section className="s-faq">
-            <div className="s-faq-container">
+            <motion.div
+                initial={{ opacity: 0, y: 100 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{
+                    duration: 0.8,
+                    ease: "easeOut",
+                }}
+                className="s-faq-container">
                 <div className="s-faq-top">
                     <h1>FAQ</h1>
                 </div>
 
                 <div className="s-faq-bottom">
 
-                    <div className="s-faq-bottom-left">
+                    <motion.div
+                        initial={{ opacity: 0, y: 100 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{
+                            duration: 0.8,
+                            ease: "easeOut",
+                        }}
+                        className="s-faq-bottom-left">
                         {faqItem.map((item) => (
                             <div
                                 className="s-faq-bottom-left-card"
@@ -45,10 +62,18 @@ function Faq() {
                                 </div>
                             </div>
                         ))}
-                    </div>
+                    </motion.div>
 
                     <div className="s-faq-bottom-right">
-                        <div className="s-faq-bottom-right-content">
+                        <motion.div
+                            initial={{ opacity: 0, y: 100 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{
+                                duration: 0.8,
+                                ease: "easeOut",
+                            }}
+                            className="s-faq-bottom-right-content">
                             <div className="s-faq-bottom-right-content-title">
                                 <h2>Still Looking For an Answer?</h2>
                             </div>
@@ -65,10 +90,10 @@ function Faq() {
                                     <span><Headset size={20} /></span>
                                     Contact us</button>
                             </div>
-                        </div>
+                        </motion.div>
                     </div>
                 </div>
-            </div>
+            </motion.div>
         </section>
     );
 }

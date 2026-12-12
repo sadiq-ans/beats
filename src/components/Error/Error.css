@@ -1,7 +1,7 @@
 .s-error {
     width: 100%;
     height: 100%;
-    margin-top: var(--space-20);
+    margin-top: var(--space-20)
 }
 
 .s-error-container {
@@ -14,28 +14,28 @@
     position: relative;
     padding: 100px 0;
     border: 1px solid var(--border-color);
-    border-radius: var(--border-radius-lg);
+    border-radius: var(--border-radius-lg)
 }
 
 .s-error-container h1 {
     font-size: var(--font-4xl);
     font-weight: var(--font-weight-semibold);
     color: var(--primary);
-    margin-top: var(--space-10);
+    margin-top: var(--space-10)
 }
 
 .s-error-container p {
     color: var(--theme2);
     width: 60%;
-    margin-top: var(--space-3);
+    margin-top: var(--space-3)
 }
 
 .s-error-container button {
-    margin-top: var(--space-6);
+    margin-top: var(--space-6)
 }
 
 .s-error-container button span {
-    margin-right: var(--space-3);
+    margin-right: var(--space-3)
 }
 
 .s-404 {
@@ -43,5 +43,5 @@
     position: absolute;
     z-index: -1;
     color: var(--theme3);
-    font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold)
 }

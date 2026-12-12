@@ -1,5 +1,6 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { blogItem } from "../../data/blogData";
+import { motion } from "motion/react";
 import "./Blog.css"
 
 function Blog() {
@@ -10,28 +11,45 @@ function Blog() {
             <section className="s-blogs">
                 <div className="s-blogs-container">
 
-                    <div className="s-container-header">
+                    <motion.div
+                        initial={{ opacity: 0, y: 100 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{
+                            duration: 0.8,
+                            ease: "easeOut",
+                        }}
+                        className="s-container-header">
                         <div className="left">
                             <h1>Latest Articles</h1>
                             <p>Explore the latest products & trending collections.</p>
                         </div>
 
                         <div className="right">
-                            <button onClick={() => navigate("/products")} className="s-dark-btn">Explore Now</button>
+                            <button onClick={() => navigate("/blogs")} className="s-dark-btn">Explore Now</button>
                         </div>
-                    </div>
+                    </motion.div>
 
-                    <div className="s-blogs-bottom-content">
+                    <motion.div
+                        initial={{ opacity: 0, y: 100 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{
+                            duration: 0.8,
+                            ease: "easeOut",
+                        }}
+                        className="s-blogs-bottom-content">
 
-                        {blogItem.map((item) => (
-                            <div
+                        {blogItem.slice(0, 3).map((item) => (
+                            <Link
                                 className="s-blogs-bottom-card"
                                 key={item.id}
+                                to={`/blogs/${item.id}`}
                             >
                                 <div className="s-blogs-bottom-card-top">
 
                                     <div className="s-blogs-bottom-card-top-image-label">
-                                        <p>{item.category}</p>
+                                        <p>● {item.category}</p>
                                     </div>
 
                                     <div className="s-blogs-bottom-card-top-image">
@@ -57,12 +75,12 @@ function Blog() {
                                         <p> {item.author} <span>{item.date}</span> </p>
                                     </div>
                                 </div>
-                            </div>
+                            </Link>
                         ))}
-                    </div>
+                    </motion.div>
                 </div>
-            </section>
-        </div>
+            </section >
+        </div >
     );
 }
 

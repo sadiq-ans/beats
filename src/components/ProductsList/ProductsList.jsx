@@ -1,47 +1,52 @@
-import { Heart } from "lucide-react"
+import { Heart, FolderHeart, Star } from "lucide-react"
 import { productItems } from "../../data/productListsData";
 import { Link } from "react-router-dom";
-import "./ProductsList.css"
+import "./ProductsList.css";
+import { useContext } from "react";
+import { FavoriteContext } from "../../context/FavoriteContext";
+import { motion } from "motion/react";
 
 function ProductsList() {
+
+    const { addFavorite, isFavorite } = useContext(FavoriteContext);
+
     return (
         <div>
             <section className="s-product s-product-section">
                 <div className="s-product-container">
                     <div className="s-container-header">
                         <div className="left">
-                            <h1>24 Products</h1>
-                        </div>
-
-                        <div className="right">
-                            <p>Sort By:</p>
-                            <select>
-                                <option value="">A-Z</option>
-                                <option value="">Z-A</option>
-                                <option value="">Price, low to high</option>
-                                <option value="">Price, high to low</option>
-                                <option value="">Date, Old to new</option>
-                                <option value="">Date, New to Old</option>
-                            </select>
+                            <h1>{productItems.length} Products</h1>
                         </div>
                     </div>
                     <div className="s-product-list-grid">
 
                         {productItems.map((item) => (
-                            <Link
+                            <motion.div
+                                initial={{ opacity: 0, y: 100 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{
+                                    duration: 0.8,
+                                    ease: "easeOut",
+                                }}
                                 className="s-product-card"
                                 key={item.id}
-                                to={`/products/${item.id}`}
                             >
                                 <div className="s-product-card-img s-product-card-img-grid">
-                                    <button><Heart size={20} /></button>
-                                    <img
-                                        src={item.image}
-                                        alt={item.name}
-                                    />
+                                    <button className="s-product-card-img-btn1" onClick={() => addFavorite(item.id)}>{isFavorite(item.id) ? <FolderHeart size={20} className="s-heart-active" /> : <Heart size={20} />}</button>
+                                    <Link to={`/products/${item.id}`}>
+                                        <img
+                                            src={item.image}
+                                            alt={item.name}
+                                        />
+                                    </Link>
+                                    <p className="s-product-card-img-btn2">
+                                        <Star size={14} />
+                                        {item.rating}</p>
                                 </div>
 
-                                <div className="s-product-card-content">
+                                <Link to={`/products/${item.id}`} className="s-product-card-content">
                                     <h1>{item.name}</h1>
                                     <h2>
                                         {item.price}
@@ -49,8 +54,8 @@ function ProductsList() {
                                     </h2>
                                     <p>{item.category}</p>
 
-                                </div>
-                            </Link>
+                                </Link>
+                            </motion.div>
                         ))}
 
                     </div>

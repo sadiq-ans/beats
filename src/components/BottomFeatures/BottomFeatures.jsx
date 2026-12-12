@@ -1,3 +1,4 @@
+import { motion } from "motion/react";
 import "./BottomFeatures.css"
 
 const bottomFeaturesItem = [
@@ -51,7 +52,15 @@ function BottomFeatures() {
         <section className="s-bottom-features">
             <div className="s-bottom-features-container">
 
-                <div className="s-bottom-features-content">
+                <motion.div
+                    initial={{ opacity: 0, y: 100 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{
+                        duration: 0.8,
+                        ease: "easeOut",
+                    }}
+                    className="s-bottom-features-content">
                     {bottomFeaturesItem.map((item) => (
                         <div
                             className="s-bottom-features-card"
@@ -65,7 +74,7 @@ function BottomFeatures() {
                             <p>{item.description}</p>
                         </div>
                     ))}
-                </div>
+                </motion.div>
 
             </div>
         </section>

@@ -6,9 +6,14 @@ import "./index.css";
 import "./styles/global.css";
 import "./styles/disable.css";
 import App from "./App";
+import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
+import { FavoriteProvider } from "./context/FavoriteContext";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <BrowserRouter>
-    <App />
+    <FavoriteProvider>
+      <ScrollToTop />
+      <App />
+    </FavoriteProvider>
   </BrowserRouter>
 );

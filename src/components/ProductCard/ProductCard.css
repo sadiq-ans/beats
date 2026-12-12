@@ -1,8 +1,7 @@
-/* New Product */
 .s-product {
     width: 100%;
     height: 100%;
-    margin-top: var(--space-20);
+    margin-top: var(--space-20)
 }
 
 .s-product-container {
@@ -10,32 +9,32 @@
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    align-items: center;
+    align-items: center
 }
 
 .s-container-header {
     width: 100%;
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: flex-start
 }
 
 .s-container-header>.left h1 {
     font-size: var(--font-3xl);
     font-weight: var(--font-weight-medium);
     color: var(--primary);
-    text-transform: capitalize;
+    text-transform: capitalize
 }
 
 .s-container-header>.left p {
     font-size: var(--font-lg);
     font-weight: var(--font-weight-normal);
     color: var(--secondary);
-    margin-top: var(--space-2);
+    margin-top: var(--space-2)
 }
 
 .s-container-header>.right button {
-    margin: 0;
+    margin: 0
 }
 
 .s-product-list {
@@ -45,12 +44,12 @@
     display: flex;
     justify-content: space-between;
     align-items: start;
-    gap: var(--space-3);
+    gap: var(--space-3)
 }
 
 .s-product-card {
     width: 100%;
-    cursor: pointer;
+    cursor: pointer
 }
 
 .s-product-card-img {
@@ -61,27 +60,42 @@
     position: relative
 }
 
-.s-product-card-img>button {
+.s-product-card-img-btn1,
+.s-product-card-img-btn2 {
+    position: absolute;
+    color: var(--secondary);
+    z-index: 100;
+    transition: var(--transition-normal)
+}
+
+.s-product-card-img-btn1 {
     width: 40px;
     height: 40px;
     border-radius: var(--border-radius-xl);
-    position: absolute;
     top: var(--space-3);
     right: var(--space-3);
     background-color: var(--theme4);
     border: 1px solid var(--border-color);
-    color: var(--secondary);
-    transition: var(--transition-normal);
-    box-shadow: var(--shadow-sm);
-    z-index: 100;
+    box-shadow: var(--shadow-sm)
+}
+
+.s-product-card-img-btn2 {
+    border-radius: var(--border-radius);
+    bottom: var(--space-3);
+    left: var(--space-3);
+    font-size: var(--font-sm);
+    display: flex;
+    align-items: center;
+    gap: var(--space-1)
 }
 
 .s-product-card:hover .s-product-card-img>button {
-    transform: scale(1.1);
+    transform: scale(1.1)
 }
 
-.s-product-card-img>button:hover {
-    color: var(--accent);
+.s-product-card-img>.s-product-card-img-btn1:hover,
+.s-product-card:hover .s-product-card-content h1 {
+    color: var(--accent-hover)
 }
 
 .s-product-card-img img {
@@ -89,7 +103,7 @@
     height: 100%;
     object-fit: cover;
     object-position: center;
-    transition: var(--transition-normal);
+    transition: var(--transition-normal)
 }
 
 .s-product-card-content {
@@ -98,7 +112,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    text-transform: capitalize;
+    text-transform: capitalize
 }
 
 .s-product-card-content h1 {
@@ -106,17 +120,13 @@
     font-weight: var(--font-weight-normal);
     color: var(--primary);
     margin-bottom: var(--space-1);
-    transition: var(--transition-normal);
-}
-
-.s-product-card:hover .s-product-card-content h1 {
-    color: var(--accent);
+    transition: var(--transition-normal)
 }
 
 .s-product-card-content h2 {
     font-size: var(--font-lg);
     font-weight: var(--font-weight-semibold);
-    color: var(--primary);
+    color: var(--primary)
 }
 
 .s-product-card-content h2 span {
@@ -124,16 +134,29 @@
     font-weight: var(--font-weight-normal);
     color: var(--theme2);
     text-decoration: line-through;
-    margin-left: var(--space-2);
+    margin-left: var(--space-2)
 }
 
 .s-product-card-content p {
     font-size: var(--font-sm);
     font-weight: var(--font-weight-medium);
     margin-top: var(--space-3);
-    color: var(--secondary);
+    color: var(--secondary)
+}
+
+.s-product-card .s-product-card-img {
+    cursor: auto
 }
 
 .s-product-card:hover .s-product-card-img img {
-    transform: scale(1.05);
+    transform: scale(1.05)
+}
+
+.s-heart-active {
+    color: var(--accent)
+}
+
+.s-product-card-img>button:has(.s-heart-active) {
+    border: 1px solid var(--accent);
+    background-color: var(--theme3)
 }
